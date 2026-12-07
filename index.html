@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Number guessing game</title>
+    <!-- CSS DI BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <!-- ICONE BOOTSTRAP -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <!-- CSS PERSONALE -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <!-- IN H1 METTERE IL FONT -->
+    <div class="starting w-75 mx-auto mt-4 text-center bg-light">
+        <h1 class="mt-4">Number Guessing Game</h1>
+        <div class="istruzioni d-flex justify-content-center align-items-center">
+            <i id="istr" onclick="mostra()" class="bi bi-arrow-right-circle fs-3 me-3" style="cursor:pointer"></i>
+            <h2 class="mb-0">Istruzioni</h2>
+        </div>
+        <p id="testo-istruzioni" class="d-none mt-2">Il computer genera un numero casuale da 0 a 100. Tu dovrai
+            indovinarlo. Hai a disposizione 7 tentativi.</p>
+        <button id="pulsante" type="button" onclick="gioca()" class="btn btn-primary mb-3">GIOCA</button>
+    </div>
+
+    <div id="game" class="gioco d-none w-75 mx-auto mt-5 text-center bg-light">
+        <div class="pt-4 d-flex justify-content-center align-items-center gap-2">
+            <form> 
+                <input type="number" id="input" class="form-control" placeholder="Inserisci numero" style="max-width:150px">
+            </form>
+
+            <button type="button" onclick="check()" class="btn btn-info text-white">Check</button>
+        </div>
+        <h3 id="risultato" class="my-3"></h3>
+        <div class="row pb-4 px-3">
+            <div class="col-4">
+                <p>Tentativi Rimasti</p>
+                <i class="bi bi-joystick fs-4"></i>
+                <p id="tentativi">7</p>
+            </div>
+            <div class="col-4">
+                <p>Suggerimenti</p>
+                <i class="bi bi-info-square fs-4"></i>
+                <p id="suggerimento" class="fst-italic text-primary"></p>
+            </div>
+            <div class="col-4">
+                <p>Numeri inseriti</p>
+                <i class="bi bi-pencil-square fs-4"></i>
+                <p id="numeri-inseriti"></p>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- SCRIPT PERSONALE -->
+    <script src="./js/script.js"></script>
+    <!-- SCRIPT DI BOTSTRAP -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
